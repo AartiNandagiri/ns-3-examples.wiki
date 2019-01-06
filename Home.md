@@ -13,5 +13,25 @@ Other links: 10 Mbps capacity, 1ms delay
 We examine the effect of buffer size at R1 on the TCP throughput. We also monitor the rate of change of congestion window over time.
 ### Simulation
 We run the simulation for 10 seconds to get steady-state results. 
+### Results
+1. Congestion Window as a function of time
+![Congestion Window as a function of time](https://github.com/AartiNandagiri/ns-3-examples/blob/master/1Cwnd.png)
 
+2. Average throughput as a function of time
+![Average throughput as a function of time](https://github.com/AartiNandagiri/ns-3-examples/blob/master/1TputvsBuffer.png)
+
+## Example 2
+Performance of TCP is evaluated in the presence of background traffic. The network consists a source sending TCP packets to a sink through two intermediate routers. The bottleneck link is shared by a flow of video traffic. A trace of packets for the movie Jurassic Park is sent over the network. 
+### Topology
+
+
+Bottleneck link: 1Mbps capacity, 3ms delay
+
+Other links: 10Mbps capacity, 1ms delay
+### Performance metrics
+We examine the throughput of the TCP flow at R1.
+### Simulation
+The TCP flow starts first followed by the UDP flow after 10 seconds. We run the simulation for 200 seconds.
+### Results
+1. TCP throughput as a function of time
 
