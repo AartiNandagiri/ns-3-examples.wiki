@@ -6,9 +6,9 @@ Performance of TCP is evaluated when there is no background traffic. The network
 
    N1------R1-------R2------N2
 
-Link between routers: 1 Mbps capacity, 3ms delay
+Link between routers: 1 Mbps capacity, 3 ms delay
 
-Other links: 10 Mbps capacity, 1ms delay
+Other links: 10 Mbps capacity, 1 ms delay
 ### Performance metrics
 We examine the effect of buffer size at R1 on the TCP throughput. We also monitor the rate of change of congestion window over time.
 ### Simulation
@@ -23,11 +23,11 @@ We run the simulation for 10 seconds to get steady-state results.
 ## Example 2
 Performance of TCP is evaluated in the presence of background traffic. The network consists a source sending TCP packets to a sink through two intermediate routers. The bottleneck link is shared by a flow of video traffic. A trace of packets for the movie Jurassic Park is sent over the network. 
 ### Topology
+![Network topology](https://github.com/AartiNandagiri/ns-3-examples/blob/master/2Topology.png)
 
+Bottleneck link: 1 Mbps capacity, 3 ms delay
 
-Bottleneck link: 1Mbps capacity, 3ms delay
-
-Other links: 10Mbps capacity, 1ms delay
+Other links: 10 Mbps capacity, 1 ms delay
 ### Performance metrics
 We examine the throughput of the TCP flow at R1.
 ### Simulation
@@ -37,6 +37,26 @@ The TCP flow starts first followed by the UDP flow after 10 seconds. We run the 
 ![TCP throughput as a function of time](https://github.com/AartiNandagiri/ns-3-examples/blob/master/2TputvsTime.png)
 
 ## Example 3
-Performance of Random Early Detection (RED) is evaluated against First In First Out (FIFO) with droptail. The network consists of five clients sending TCP packets to their corresponding servers through two routers. We first run the simulation with FIFO on R1 and then replace it with RED.
+Performance of Random Early Detection (RED) is evaluated against First In First Out (FIFO) with drop-tail. The network consists of five clients sending TCP packets to their corresponding servers through two routers. We first run the simulation with FIFO on R1 and then replace it with RED.
+## Network topology
+
+Bottleneck link: 50 Mbps capacity, 10 ms delay
+
+Other links: 100 Mbps, 1 ms delay
+
+The maximum queue size at R1 is set to 100 packets.
+
+RED parameters are set as follows: 
+
+minimum threshold = 20 packets
+
+maximum threshold = 80 packets
+
+maximum packet drop probability = 0.1
+
+weight parameter = 0.002
+
 ### Performance metrics
 We examine the queue length (buffer occupancy) at R1.
+### Simulation
+We run the simulation for 20 seconds.
