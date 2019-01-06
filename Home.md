@@ -34,4 +34,9 @@ We examine the throughput of the TCP flow at R1.
 The TCP flow starts first followed by the UDP flow after 10 seconds. We run the simulation for 200 seconds.
 ### Results
 1. TCP throughput as a function of time
+![TCP throughput as a function of time](https://github.com/AartiNandagiri/ns-3-examples/blob/master/2TputvsTime.png)
 
+## Example 3
+Performance of Random Early Detection (RED) is evaluated against First In First Out (FIFO) with droptail. The network consists of five clients sending TCP packets to their corresponding servers through two routers. We first run the simulation with FIFO on R1 and then replace it with RED.
+### Performance metrics
+We examine the queue length (buffer occupancy) at R1.
