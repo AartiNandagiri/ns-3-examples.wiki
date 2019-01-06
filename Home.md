@@ -48,13 +48,13 @@ The maximum queue size at R1 is set to 100 packets.
 
 RED parameters are set as follows: 
 
-minimum threshold = 20 packets
+  -minimum threshold = 20 packets
 
-maximum threshold = 80 packets
+  -maximum threshold = 80 packets
 
-maximum packet drop probability = 0.1
+  -maximum packet drop probability = 0.1
 
-weight parameter = 0.002
+  -weight parameter = 0.002
 
 ### Performance metrics
 We examine the queue length (buffer occupancy) at R1.
