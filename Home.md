@@ -14,14 +14,14 @@ We examine the effect of buffer size at R1 on the TCP throughput. We also monito
 ### Simulation
 We run the simulation for 10 seconds to get steady-state results. 
 ### Results
-1. Congestion Window as a function of time
+1. Congestion Window as a function of time.
 ![Congestion Window as a function of time](https://github.com/AartiNandagiri/ns-3-examples/blob/master/1Cwnd.png)
 
-2. Average throughput as a function of time
+2. Average throughput as a function of time.
 ![Average throughput as a function of time](https://github.com/AartiNandagiri/ns-3-examples/blob/master/1TputvsBuffer.png)
 
 ## Example 2
-Performance of TCP is evaluated in the presence of background traffic. The network consists a source sending TCP packets to a sink through two intermediate routers. The bottleneck link is shared by a flow of video traffic. A trace of packets for the movie Jurassic Park is sent over the network. 
+Performance of TCP is evaluated in the presence of background traffic. The network consists a source sending TCP packets to a sink through two intermediate routers. The bottleneck link is shared between the TCP flow and video traffic (UDP flow). A trace of packets for the movie Jurassic Park is sent over the network. 
 ### Topology
 ![Network topology](https://github.com/AartiNandagiri/ns-3-examples/blob/master/2Topology.png)
 
@@ -33,7 +33,7 @@ We examine the throughput of the TCP flow at R1.
 ### Simulation
 The TCP flow starts first followed by the UDP flow after 10 seconds. We run the simulation for 200 seconds.
 ### Results
-1. TCP throughput as a function of time
+1. TCP throughput as a function of time.
 ![TCP throughput as a function of time](https://github.com/AartiNandagiri/ns-3-examples/blob/master/2TputvsTime.png)
 
 ## Example 3
@@ -59,4 +59,7 @@ RED parameters are set as follows:
 ### Performance metrics
 We examine the queue length (buffer occupancy) at R1.
 ### Simulation
-We run the simulation for 20 seconds.
+The start time for the sources is set using an exponential distribution. We run the simulation for 20 seconds.
+### Results
+1. Evolution of buffer occupancy under FIFO and RED.
+![Buffer occupancy comparison](https://github.com/AartiNandagiri/ns-3-examples/blob/master/qc.png)
