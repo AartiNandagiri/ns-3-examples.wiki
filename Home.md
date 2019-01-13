@@ -21,7 +21,7 @@ We run the simulation for 10 seconds to get steady-state results.
 ![Average throughput as a function of time](https://github.com/AartiNandagiri/ns-3-examples/blob/master/1TputvsBuffer.png)
 
 ## Example 2
-Performance of TCP is evaluated in the presence of background traffic. The network consists of a source node (N1) sending TCP packets to a destination node (N3) through two intermediate routers. There is another flow of UDP packets from node N2 to node N4. Thus the bottleneck link is shared between the TCP flow and a UDP flow (video traffic). A trace of packets for the movie Jurassic Park is sent over the network. 
+Performance of TCP is evaluated in the presence of background traffic. The network consists of a source node (N0) sending TCP packets to a destination node (N2) through two intermediate routers. There is another flow of UDP packets from node N1 to node N3. Thus the bottleneck link is shared between the TCP flow and a UDP flow (video traffic). A trace of packets for the movie Jurassic Park is sent over the network. 
 ### Topology
 ![Network topology](https://github.com/AartiNandagiri/ns-3-examples/blob/master/2Topology.png)
 
