@@ -18,6 +18,7 @@ We run the simulation for 10 seconds to get steady-state results.
 ![Congestion Window as a function of time](https://github.com/AartiNandagiri/ns-3-examples/blob/master/1Cwnd.png)
 
 The graph shows that TCP receives acknowledgements at a constant rate in the absence of background traffic.
+
 2. Average throughput as a function of time.
 ![Average throughput as a function of time](https://github.com/AartiNandagiri/ns-3-examples/blob/master/1TputvsBuffer.png)
 
