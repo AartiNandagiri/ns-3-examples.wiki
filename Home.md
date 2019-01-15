@@ -40,7 +40,7 @@ The TCP flow starts first followed by the UDP flow after 10 seconds. We run the 
 1. TCP throughput as a function of time.
 ![TCP throughput as a function of time](https://github.com/AartiNandagiri/ns-3-examples/blob/master/2TputvsTime.png)
 
-The graph shows that after 10 seconds due to the background video traffic, the throughput starts to vary. 
+The graph shows that the throughput starts to vary after 10 seconds due to the background video traffic. 
 ## Example 3
 Performance of Random Early Detection (RED) is evaluated against First In First Out (FIFO) with drop-tail. The network consists of five clients sending TCP packets to their corresponding servers through two routers. We first run the simulation with FIFO on R1 and then replace it with RED.
 ## Network topology
